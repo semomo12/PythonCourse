@@ -1,0 +1,96 @@
+{
+    "details": "Generated for semh24 at 2024-11-06 23:48:03.",
+    "key": "19757629c8641023e3c601e5c6212e40",
+    "summary": {
+        "questions": 14,
+        "points": 18,
+        "pass": 12.0,
+        "passdistinct": 18.0
+    },
+    "points": {
+        "1.1": 1,
+        "1.2": 1,
+        "1.3": 1,
+        "1.4": 1,
+        "1.5": 1,
+        "2.1": 1,
+        "2.2": 1,
+        "2.3": 1,
+        "2.4": 1,
+        "2.5": 1,
+        "2.6": 1,
+        "2.7": 1,
+        "3.1": 3,
+        "3.2": 3
+    },
+    "answers": {
+        "1.1": [
+            "Whitaker",
+            "butterfly",
+            "Depp",
+            "drums"
+        ],
+        "1.2": [
+            "table",
+            "yellow",
+            "money",
+            "wall",
+            "desk",
+            "chair",
+            "floor"
+        ],
+        "1.3": [
+            "table",
+            "wall",
+            "potato",
+            "chair",
+            "floor"
+        ],
+        "1.4": [
+            "Whitaker",
+            "Sheen",
+            "Depp",
+            "Dafoe",
+            "Berenger"
+        ],
+        "1.5": [
+            "lion",
+            "tiger",
+            "ozelot",
+            "bobcat"
+        ],
+        "2.1": 173,
+        "2.2": 129.0,
+        "2.3": "The grass is growing",
+        "2.4": [
+            "tree",
+            "green",
+            "purple",
+            "water",
+            "sky"
+        ],
+        "2.5": false,
+        "2.6": true,
+        "2.7": [
+            "s",
+            "a",
+            "e",
+            "d",
+            "c"
+        ],
+        "3.1": [
+            70,
+            120,
+            230,
+            360,
+            5670
+        ],
+        "3.2": [
+            498,
+            78,
+            50,
+            22,
+            2
+        ]
+    }
+}
